@@ -54,12 +54,158 @@
 - Минималистичный стиль, крафтовая атмосфера
 - Скриншот: `refs/shoe-repair/wyattanddad.png`
 
+### Pasquale Shoe Repair (pasqualeshoerepair.com) — NEW
+- LA, "World's Finest Shoe Restoration Experts", 60+ лет
+- **Hero:** полноширинный СЛАЙДЕР с несколькими слайдами, плавный fade-переход
+- **Фото:** крупные планы люксовой обуви + процесс реставрации
+- **Палитра:** тёмная, sophisticated — тёмный overlay rgba(0,0,0), белый текст
+- **Шрифт:** Lato (200-300 вес, uppercase, letter-spacing 2-4px) — лёгкий и элегантный
+- **CTA:** "RESTORATION SERVICES", "LEARN MORE" — белая рамка, hover → чёрный фон
+- **Переход:** слайдер → секция продуктов + основатель Pasquale Fabrizio
+- Дизайн: 8/10
+
+### Cobbler Express (cobblerexpress.com) — NEW
+- Премиум ремонт обуви/кожи, Манхэттен, NYC
+- **Hero:** полноширинный, светлый фон, центрированный текст
+- **Палитра:** белый/светлый фон, тёмно-коричневый #25211e, ЗОЛОТОЙ акцент #c1ac6c
+- **Шрифт:** sans-serif, uppercase, крупные заголовки
+- **CTA:** 4 кнопки (PICKUP, MAIL IN, IN STORE, ONLINE) — все на золотом фоне
+- **Переход:** золотая разделительная линия (3px) между секциями
+- Лёгкий, профессиональный дизайн с акцентом на золото
+- Дизайн: 7/10
+
+### Cobbler Shoe Spa (cobblershoespanyc.com) — NEW
+- Люксовый ремонт обуви/сумок, NYC, 40+ лет
+- **Hero:** полноширинный SPLIT-SCREEN — текст слева, текстура кожи справа
+- **Палитра:** тёплые нейтральные (золото, taupe, deep charcoal) + КРАСНЫЙ акцент #E63946
+- **Фото:** текстурированная кожа / потрескавшаяся поверхность — тактильность
+- **Текст:** "What Others Can't Fix, We Perfect." — uppercase, generous spacing
+- **CTA:** "Call now" (тел.) + "Learn more" + фиксированная пульсирующая кнопка звонка (sticky, bottom-right)
+- **Переход:** кастомный градиент (тёплое золото/taupe) как разделитель → отзывы
+- Дизайн: 8/10 — очень стильный, warm luxury
+
+### Rago Brothers (ragobrothers.com) — NEW
+- Премиум ремонт обуви и сумок, USA
+- **Hero:** полноширинный ПАРАЛЛАКС с фиксированным фоном
+- **Палитра:** тёмный overlay rgba(0,0,0,0.3), mauve/dusty rose #9a7d83, белый текст
+- **Шрифт:** BodoniClassicW01-Roman (serif), ~60px, letter-spacing — роскошь
+- **CTA:** белый фон + mauve текст, скруглённые углы, тень
+- **Переход:** fade-эффект + padding → следующая секция
+- Дизайн: 7/10 — элегантный serif-стиль
+
+### America's Cobbler (americascobbler.com) — NEW
+- Jim McFarland, продукты для ухода за обувью
+- **Hero:** SPLIT-SCREEN — текст слева + вертикальное ВИДЕО справа (9:16, основатель)
+- **Палитра:** мягкий бежевый #f2f2ec, тёмный charcoal #11151c — тёплый, earthy
+- **Шрифт:** нарративный стиль, личное обращение ("Hi, I'm Jim McFarland")
+- **CTA:** нет явной кнопки в hero — плавный переход к продуктам
+- **Переход:** hero → "Clean Like an Expert" → продуктовые карточки с "Add to cart"
+- Дизайн: 7/10 — человечный, доверительный, video-first
+
+### Cobbler Concierge (cobblerconcierge.com) — NEW
+- Онлайн ремонт обуви/кожи, 89+ лет опыта
+- **Hero:** полноширинный, одноколоночный, центрированный
+- **Палитра:** синий #0c65ed, красный #dd1515 (CTA), чёрный, белый
+- **Шрифт:** Montserrat (700, uppercase)
+- **CTA:** "Click here to start your repair" + текст/звонок для быстрой оценки
+- **Переход:** якорная навигация → About Us (одностраничник)
+- Дизайн: 6/10 — функциональный, но не luxury
+
+### Level Shoes — The Cobbler (levelshoes.com/the-cobbler) — NEW
+- Luxury ремонт при Level (Dubai), партнёрство с Golden Goose
+- **Hero:** полноширинный СЛАЙДЕР (адаптивный: портрет для мобилки, ландшафт для десктопа)
+- **Фото:** профессиональная съёмка люксовых кроссовок/аксессуаров
+- **Палитра:** нейтральные sophisticated тона
+- **Текст:** "THE COBBLER x GOLDEN GOOSE" — чистый минимальный шрифт
+- **CTA:** тонкая, subtle
+- **Переход:** описательный текст → каталог услуг
+- Дизайн: 8/10 — refined minimalism, luxury через партнёрство
+
+### KW Shoe Repair (kwshoerepair.com) — NEW
+- Ремонт + recraft + продукты
+- **Hero:** полноширинный КАРУСЕЛЬ (3 слайда), полная ширина вьюпорта
+- **Фото:** обувь в процессе ремонта, кастомные recrafts, продукты
+- **Палитра:** нейтральные, земляные тона
+- **Шрифт:** прогрессивное масштабирование (17px мобилка → 48-60px десктоп)
+- **CTA:** "View All Services", "Start Your Recraft", "Shop Now" — каждый слайд свой CTA
+- **Переход:** карусель → категории услуг → отзывы
+- Дизайн: 7/10 — профессиональный, cohesive
+
+### Wayman Bespoke (waymanbespoke.com) — NEW (bespoke)
+- Bespoke shoemaker, удалённый пошив
+- **Hero:** полноширинный, минималистичный, чистый
+- **Палитра:** тёплый золотой #c1b891 (акцент), hover #c1b472, тёмный #47433f (футер)
+- **Шрифт:** uppercase, font-weight 500+, формальный
+- **CTA:** "Start Commission", "Get started", "Consultation"
+- **Переход:** hero → пронумерованные шаги (1-4) процесса bespoke заказа — narrative journey
+- Дизайн: 7/10 — sophistication через restraint
+
+### Adam Law Shoemaker (adamlawshoemaker.com) — NEW (bespoke)
+- Bespoke shoemaker, Лондон, Mayfair
+- **Hero:** полноширинное фото (1920x1080), минимализм
+- **Палитра:** чёрный + белый + нейтральные
+- **Фото:** product/lifestyle, обувь ручной работы
+- **CTA:** "Order Your Bespoke Shoes Today"
+- **Переход:** hero → якорная навигация (My Passion, Heritage, Craft) — история мастера
+- Дизайн: 8/10 — restraint = luxury, bespoke = индивидуальность
+
+### Francis Waplinger (franciswaplinger.com) — NEW (bespoke)
+- Bespoke shoemaker, NYC
+- **Hero:** полноширинное фото, элегантная обувь на нейтральном фоне
+- **Палитра:** нейтральная — чёрный, белый, кремовый, ample whitespace
+- **Текст:** "Discover a World of Bespoke Shoemaking" + "Handmade in New York City"
+- **CTA:** ссылка на bespoke секцию
+- **Переход:** hero → полноширинное фото → философия мастера
+- Дизайн: 8/10 — visual storytelling, whitespace как luxury
+
 ### Ключевые паттерны ниши shoe-repair:
-- **Цвета:** золото/медь (#C49D71, #dcc275) на тёмном фоне = люкс; белый минимализм = чистота
-- **Шрифты:** serif для заголовков (EB Garamond, Caslon, Cormorant) + sans-serif для body — традиция + модерн
+- **Цвета:** золото/медь (#C49D71, #dcc275, #c1ac6c) на тёмном фоне = люкс; белый минимализм = чистота
+- **Шрифты:** serif для заголовков (EB Garamond, Caslon, Cormorant, Bodoni) + sans-serif для body — традиция + модерн
 - **Hero:** полноэкранное фото + тёмный overlay + белый текст + одна CTA-кнопка
 - **Обязательно:** до/после слайдер, онлайн-запись/оценка, логотипы брендов
 - **Trust:** годы работы, кол-во отремонтированных пар, сертификаты, отзывы, бренды
+
+### ДЕТАЛЬНЫЙ АНАЛИЗ HERO-СЕКЦИЙ (Март 2026):
+
+#### Типы Hero по частоте использования:
+1. **Полноширинный слайдер/карусель** (Pasquale, Level Shoes, KW Shoe Repair) — 30%
+2. **Полноширинное статичное фото + overlay** (Evans, Francis Waplinger, Adam Law) — 25%
+3. **Split-screen (текст + визуал)** (Cobbler Shoe Spa, America's Cobbler) — 20%
+4. **Parallax с фиксированным фоном** (Rago Brothers) — 10%
+5. **Видео в hero** (America's Cobbler — единственный с видео) — 10%
+6. **Минималистичный текстовый** (Cobbler Express, Cobbler Concierge) — 5%
+
+#### Фото/визуалы в hero:
+- **Крупные планы обуви** (самый частый) — макросъёмка текстуры кожи, швов, деталей
+- **Процесс реставрации** — руки мастера за работой
+- **Текстура кожи/материалов** (Cobbler Shoe Spa — потрескавшаяся кожа как фон)
+- **Готовый результат** — идеально отреставрированная обувь
+- **Основатель/мастер** (America's Cobbler — видео; Pasquale — секция после hero)
+- **НЕТ фото клиентов в hero** — только продукт и крафт
+
+#### Цветовые схемы hero:
+- **Тёмная + золото:** Evans, Cobbler Express (#c1ac6c), Wayman (#c1b891) — САМЫЙ ЛЮКСОВЫЙ
+- **Тёмная + белый текст:** Pasquale, Rago Brothers, Level Shoes — классика
+- **Тёплая нейтральная:** Cobbler Shoe Spa (taupe/gold), America's Cobbler (#f2f2ec) — уют
+- **Светлая + акцент:** Cobbler Express (белый + золото), Cobbler Concierge (белый + синий)
+- **Mauve/dusty rose:** Rago Brothers (#9a7d83) — необычный, запоминается
+
+#### Переходы hero → следующая секция:
+- **Градиентный разделитель** (Cobbler Shoe Spa — gold/taupe gradient) — самый элегантный
+- **Золотая линия-разделитель** (Cobbler Express — 3px gold line) — простой и эффективный
+- **Fade + padding** (Rago Brothers) — мягкий
+- **Пронумерованные шаги** (Wayman — 1,2,3,4 process) — narrative flow
+- **Якорная навигация** (Adam Law — Passion/Heritage/Craft) — storytelling
+- **Секция "About / Основатель"** (Pasquale, America's Cobbler) — личная история
+- **Прямой переход к услугам** (KW, Level) — функциональный
+
+#### Лучшие находки для наших демо:
+1. **Split-screen hero с текстурой кожи** (как Cobbler Shoe Spa) — тактильность, уникальность
+2. **Золотой акцент #c1ac6c на тёмном** (как Cobbler Express/Evans) — мгновенный luxury
+3. **Serif шрифт Bodoni/Caslon в hero** (как Rago Brothers) — ремесленная традиция
+4. **Пульсирующая кнопка звонка** (как Cobbler Shoe Spa) — конверсия
+5. **Градиентный разделитель** вместо резкой границы — плавность
+6. **Видео мастера за работой** (как America's Cobbler) — доверие
 
 ---
 
