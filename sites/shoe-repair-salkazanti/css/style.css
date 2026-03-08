@@ -2665,7 +2665,7 @@ p + p { margin-top: 1em; }
   font-size: clamp(6rem, 15vw, 12rem);
   font-weight: 800;
   line-height: 1;
-  color: var(--color-primary-light);
+  color: var(--color-accent);
   margin-bottom: 1rem;
 }
 .error-page__title {

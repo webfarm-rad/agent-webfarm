@@ -530,4 +530,31 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  /* ------------------------------------------------
+     16. PHONE INPUT MASK (+7 (___) ___-__-__)
+     ------------------------------------------------ */
+  var phoneInputs = document.querySelectorAll('input[type="tel"]');
+  phoneInputs.forEach(function (input) {
+    input.addEventListener('input', function (e) {
+      var val = input.value.replace(/\D/g, '');
+      if (val.length === 0) { input.value = ''; return; }
+      if (val[0] === '8') val = '7' + val.slice(1);
+      if (val[0] !== '7') val = '7' + val;
+      var formatted = '+7';
+      if (val.length > 1) formatted += ' (' + val.slice(1, 4);
+      if (val.length > 4) formatted += ') ' + val.slice(4, 7);
+      if (val.length > 7) formatted += '-' + val.slice(7, 9);
+      if (val.length > 9) formatted += '-' + val.slice(9, 11);
+      input.value = formatted;
+    });
+
+    input.addEventListener('focus', function () {
+      if (!input.value) input.value = '+7 (';
+    });
+
+    input.addEventListener('blur', function () {
+      if (input.value === '+7 (' || input.value === '+7') input.value = '';
+    });
+  });
+
 });
