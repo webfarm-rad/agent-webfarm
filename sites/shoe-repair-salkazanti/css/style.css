@@ -1885,6 +1885,77 @@ p + p { margin-top: 1em; }
 }
 
 /* ------------------------------------------------
+   30b. PROCESS STEPS (about page)
+   ------------------------------------------------ */
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  counter-reset: step;
+}
+.process-step {
+  text-align: center;
+  position: relative;
+  padding: 2rem 1.5rem;
+}
+.process-step__number {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-primary-light);
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  opacity: 0.6;
+}
+.process-step__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  color: var(--color-bg-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin: 0 auto 1.25rem;
+}
+.process-step__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.process-step__text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+.process-step + .process-step::before {
+  content: '';
+  position: absolute;
+  left: -1rem;
+  top: 50%;
+  width: 2px;
+  height: 40%;
+  transform: translateY(-50%);
+  background: var(--color-border);
+}
+@media (max-width: 768px) {
+  .process-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  .process-step + .process-step::before {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .process-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------------------
    31. PAGE HERO (inner pages)
    ------------------------------------------------ */
 .page-hero {
@@ -2305,53 +2376,62 @@ p + p { margin-top: 1em; }
 }
 .video-showcase__stats span {
   font-family: var(--font-heading);
-  font-size: var(--font-size-base);
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-on-dark-muted);
+}
+.video-showcase__stats strong {
   color: var(--color-accent);
+  font-weight: 700;
+  font-size: var(--font-size-base);
 }
-.phone-frame {
-  position: relative;
-  width: 280px;
-  margin-inline: auto;
-  border-radius: 2rem;
+.insta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 6px;
+  border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-  border: 3px solid rgba(255, 255, 255, 0.1);
-  aspect-ratio: 9/16;
 }
-.phone-frame img {
+.insta-grid__item {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1/1;
+}
+.insta-grid__item--featured {
+  grid-row: 1 / 3;
+  grid-column: 1;
+  aspect-ratio: auto;
+}
+.insta-grid__item img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.4s ease;
 }
-.play-btn {
+.insta-grid__item:hover img {
+  transform: scale(1.08);
+}
+.insta-grid__item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  transition: background 0.3s ease;
+}
+.insta-grid__item:hover::after {
+  background: rgba(0, 0, 0, 0.2);
+}
+.insta-grid__play {
   position: absolute;
   inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(0, 0, 0, 0.3);
   color: #fff;
-  font-size: 3rem;
-  text-decoration: none;
-  transition: background var(--transition-base);
-}
-.play-btn:hover {
-  background: rgba(0, 0, 0, 0.5);
-  color: #fff;
-}
-.play-btn::after {
-  content: '';
-  position: absolute;
-  width: 70px;
-  height: 70px;
-  border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.5);
-  animation: pulse-ring 2s ease-out infinite;
-}
-@keyframes pulse-ring {
-  0% { transform: scale(1); opacity: 0.6; }
-  100% { transform: scale(1.5); opacity: 0; }
+  font-size: 2.5rem;
+  z-index: 2;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
 }
 
 @media (max-width: 768px) {
@@ -2361,9 +2441,11 @@ p + p { margin-top: 1em; }
   }
   .video-showcase__stats {
     justify-content: center;
+    flex-wrap: wrap;
   }
-  .phone-frame {
-    width: 220px;
+  .insta-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
   }
 }
 
