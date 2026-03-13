@@ -1,0 +1,317 @@
+{
+  "total": 31,
+  "city": "Краснодар",
+  "niche": "косметология",
+  "businesses": [
+    {
+      "name": "Excellence",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, ул. Кубанская Набережная, 4",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/excellence/1376811648/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Первый Дерматологии Косметологии и Лазерной Медицины",
+      "address": "Краснодар, п. г. т. Яблоновский, ул. Гагарина, 144, кабинет 1.14, этаж 1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 2,5",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/pervy_dermatologii_kosmetologii_i_lazernoy_meditsiny/12978644216/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Косметический кабинет",
+      "address": "Краснодар, п. г. т. Яблоновский, ул. Гагарина, 148, корп. 2",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,4",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/kosmetologichesky_kabinet/1796208220/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Лица",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, Комсомольская ул., 8",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/clinic_of_aesthetic_medicine_litsa/49680327232/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Ipclinic",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, ул. имени Пушкина, 6",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/ipclinic/56451545129/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Лазер Клиник",
+      "address": "Краснодар, Краснодар, Красная ул., 160, офис 207",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/lazer_klinick/1336475669/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Родинка",
+      "address": "Краснодар, Краснодар, Таманская ул., 153, корп. 2",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/rodinka/52170118784/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Clinica",
+      "address": "Краснодар, Краснодар, Красная ул., 72/1, этаж 2",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,7",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/clinica/90590104464/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Профиль эстетики",
+      "address": "Краснодар, Краснодар, Старокубанская ул., 92",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/132926595279/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "CosmoLaser",
+      "address": "Краснодар, Краснодар, Ставропольская ул., 201",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/cosmolaser/202486176181/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Скинерика",
+      "address": "Краснодар, Краснодар, Ставропольская ул., 230",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,7",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/skinerica/1269661275/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Love yourself",
+      "address": "Краснодар, Краснодар, Западный внутригородской округ, Кожевенная ул., 24",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/love_yourself/47995170550/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Центр лазерной медицины",
+      "address": "Краснодар, Краснодар, Северная ул., 600/1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,7",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/center_for_laser_medicine/1031076394/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Refresh Academy",
+      "address": "Краснодар, Краснодар, Ставропольская ул., 204/1, этаж 1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/refresh_academy/135894549481/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "3Z - Прогрессивная офтальмология",
+      "address": "Краснодар, Краснодар, ул. Красных Партизан, 18",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/3z_progressivnaya_oftal_mologiya/1132082443/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Skin Beauty",
+      "address": "Краснодар, Краснодар, ул. имени Калинина, 324",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/skin_beauty/158045354534/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Сфера Красоты",
+      "address": "Краснодар, Краснодар, Красная ул., 176лит5/4, офис 3055",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/sfera_krasoty/124412015522/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Dr. Flodya clinic",
+      "address": "Краснодар, Краснодар, Колхозная ул., 5",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/dr_flodya_clinic/126739254789/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Лазер Клиник",
+      "address": "Краснодар, Краснодар, ул. 1 Мая, 186",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/lazer_klinick/229860751516/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Sensation SPA",
+      "address": "Краснодар, Краснодар, ул. имени 40-летия Победы, 184, корп. 1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,7",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/sensation_spa/202390666050/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Мед-Лазер",
+      "address": "Краснодар, Краснодар, ул. Достоевского, 84/1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,5",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/med_laser/102286076408/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Gumerova. studio",
+      "address": "Краснодар, Краснодар, Фестивальный микрорайон, микрорайон Солнечный, Казбекская ул., 9, этаж 1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/gumerova_studio/95460498853/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Эстелла",
+      "address": "Краснодар, Краснодар, ул. Красных Партизан, 28",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/estella/195344726736/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Icon Estetic",
+      "address": "Краснодар, Краснодар, Фестивальный микрорайон, ул. Яна Полуяна, 39",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/icon_estetic/54039026536/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Body Silk",
+      "address": "Краснодар, Краснодар, ул. Красных Партизан, 216, этаж 2",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/body_silk/115344220871/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Аврора",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, ул. Коммунаров, 237",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,7",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/klinika_avrora/1106736887/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Малова",
+      "address": "Краснодар, Краснодар, Фестивальный микрорайон, микрорайон Солнечный, ул. Архитектора Петина, 12",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/malova/165551325552/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Face & Body",
+      "address": "Краснодар, Краснодар, Фестивальный микрорайон, микрорайон Солнечный, Казбекская ул., 16",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/face_body/205151094682/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Лазер Клиник",
+      "address": "Краснодар, Краснодар, Фестивальный микрорайон, ул. Яна Полуяна, 51/1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,6",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/lazer_klinick/156204422389/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Триера",
+      "address": "Краснодар, Краснодар, Рашпилевская ул., 256",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/triera/1765410117/",
+      "city": "Краснодар",
+      "category": "косметология"
+    },
+    {
+      "name": "Анатомия",
+      "address": "Краснодар, Краснодар, Московская ул., 61",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/anatomia/231968307655/",
+      "city": "Краснодар",
+      "category": "косметология"
+    }
+  ]
+}

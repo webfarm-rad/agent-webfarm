@@ -1,0 +1,197 @@
+{
+  "total": 19,
+  "city": "Краснодар",
+  "niche": "лазерная эпиляция",
+  "businesses": [
+    {
+      "name": "Лазер Клиник",
+      "address": "Краснодар, Краснодар, Красная ул., 160, офис 207",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/lazer_klinick/1336475669/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Laser Day",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, Красноармейская ул., 131",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/laser_day/87355193267/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Шале Сантэ",
+      "address": "Краснодар, Краснодар, ул. Красных Партизан, 238",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/chalet_sante/1213138791/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Лазер Плюс",
+      "address": "Краснодар, Краснодар, Северная ул., 490, этаж 2, помещение 209",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/lazer_plyus/28095419457/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "CosmoLaser",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, Красноармейская ул., 88",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/cosmolaser/86676702906/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Лазер Клиник",
+      "address": "Краснодар, Краснодар, ул. 1 Мая, 186",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/lazer_klinick/229860751516/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Laser Day",
+      "address": "Краснодар, Краснодар, ул. им. Героя Сарабеева В.И., 5/4",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/laser_day/36080037841/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Icon Estetic",
+      "address": "Краснодар, Краснодар, Фестивальный микрорайон, ул. Яна Полуяна, 39",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/icon_estetic/54039026536/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Дзен Лазер",
+      "address": "Краснодар, Краснодар, ул. Академика Лукьяненко, 12/1, этаж 1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/dzen_lazer/114202980959/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Epiline",
+      "address": "Краснодар, Краснодар, ул. Красных Партизан, 136, этаж 4",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/epiline/151921846467/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Body Silk",
+      "address": "Краснодар, Краснодар, ул. Красных Партизан, 216, этаж 2",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/body_silk/115344220871/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Skinerica",
+      "address": "Краснодар, Краснодар, Брянская ул., 51",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/skinerica/164993584328/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Aloha_studia",
+      "address": "Краснодар, Краснодар, ул. Карякина, 29",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/aloha_studia/3894307570/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Toplaserpro_fmr",
+      "address": "Краснодар, Краснодар, Круговая ул., 4В, корп. 6",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/toplaserpro_fmr/86907966535/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Блажкоуч Клиник",
+      "address": "Краснодар, Краснодар, Стахановская ул., 1/5",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/blazhkouch_clinic/95646902979/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Лазер мед",
+      "address": "Краснодар, Краснодар, Московская ул., 125, корп. 1, этаж 1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/lazermed/238928057072/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Novolaser",
+      "address": "Краснодар, Краснодар, Гаражная ул., 87",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/novolaser/16507894841/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Laser Day",
+      "address": "Краснодар, Краснодар, микрорайон имени Петра Метальникова, ул. Петра Метальникова, 11",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/laser_day/35314184804/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    },
+    {
+      "name": "Салон красоты",
+      "address": "Краснодар, Краснодар, Прикубанский внутригородской округ, микрорайон Московский, ул. имени Николая Семеновича Котлярова, 18",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,8",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/salon_krasoty/189836076944/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция"
+    }
+  ]
+}

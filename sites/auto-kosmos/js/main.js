@@ -1,93 +1,93 @@
-document.addEventListener('DOMContentLoaded', function () {
+/* ==========================================================================
+   КОСМОС АВТО — main.js
+   Burger menu, smooth scroll, sticky header, callback modal
+   ========================================================================== */
 
-  // --- Mobile menu toggle ---
-  const header = document.querySelector('.site-header');
-  const menuToggle = document.querySelector('.menu-toggle');
+(function () {
+    'use strict';
 
-  if (menuToggle && header) {
-    menuToggle.addEventListener('click', function (e) {
-      e.stopPropagation();
-      header.classList.toggle('nav-open');
+    // Elements
+    var header = document.getElementById('header');
+    var burger = document.getElementById('burger');
+    var nav = document.getElementById('nav');
+    var modal = document.getElementById('callbackModal');
+    var modalBackdrop = document.getElementById('modalBackdrop');
+    var modalClose = document.getElementById('modalClose');
+    var callbackForm = document.getElementById('callbackForm');
+
+    // CTA buttons that open modal
+    var ctaButtons = document.querySelectorAll('[href="#callback"]');
+
+    // ---- Burger menu ----
+    burger.addEventListener('click', function () {
+        burger.classList.toggle('burger--open');
+        nav.classList.toggle('header__nav--open');
+        document.body.classList.toggle('menu-open');
     });
 
-    // Close on nav link click
-    document.querySelectorAll('.site-header nav a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        header.classList.remove('nav-open');
-      });
+    // Close menu on link click
+    var navLinks = nav.querySelectorAll('.header__link');
+    navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+            burger.classList.remove('burger--open');
+            nav.classList.remove('header__nav--open');
+            document.body.classList.remove('menu-open');
+        });
     });
 
-    // Close on outside click
-    document.addEventListener('click', function (e) {
-      if (!header.contains(e.target)) {
-        header.classList.remove('nav-open');
-      }
-    });
-  }
-
-  // --- Smooth scroll for anchor links ---
-  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-    link.addEventListener('click', function (e) {
-      var targetId = this.getAttribute('href');
-      if (targetId === '#') return;
-      var target = document.querySelector(targetId);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
-  });
-
-  // --- Scroll animations (IntersectionObserver) ---
-  var animatedElements = document.querySelectorAll('.fade-in, .slide-up');
-  if (animatedElements.length > 0 && 'IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
+    // ---- Header scroll ----
+    var lastScroll = 0;
+    window.addEventListener('scroll', function () {
+        var scrollY = window.pageYOffset || document.documentElement.scrollTop;
+        if (scrollY > 60) {
+            header.classList.add('header--scrolled');
+        } else {
+            header.classList.remove('header--scrolled');
         }
-      });
-    }, { threshold: 0.1 });
+        lastScroll = scrollY;
+    }, { passive: true });
 
-    animatedElements.forEach(function (el) {
-      observer.observe(el);
-    });
-  }
-
-  // --- Active navigation highlight ---
-  var currentPage = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.site-header nav a').forEach(function (link) {
-    var href = link.getAttribute('href');
-    if (href === currentPage || (currentPage === '' && href === 'index.html')) {
-      link.classList.add('active');
+    // ---- Modal ----
+    function openModal() {
+        modal.classList.add('modal--open');
+        document.body.style.overflow = 'hidden';
     }
-  });
 
-  // --- Sticky header shadow ---
-  if (header) {
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 50) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
-    });
-  }
+    function closeModal() {
+        modal.classList.remove('modal--open');
+        document.body.style.overflow = '';
+    }
 
-  // --- Back to top ---
-  var backToTop = document.getElementById('backToTop');
-  if (backToTop) {
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 400) {
-        backToTop.style.display = 'flex';
-      } else {
-        backToTop.style.display = 'none';
-      }
+    ctaButtons.forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            openModal();
+        });
     });
-    backToTop.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  }
 
-});
+    modalBackdrop.addEventListener('click', closeModal);
+    modalClose.addEventListener('click', closeModal);
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('modal--open')) {
+            closeModal();
+        }
+    });
+
+    // ---- Form submit → WhatsApp ----
+    callbackForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = callbackForm.querySelector('[name="name"]').value.trim();
+        var phone = callbackForm.querySelector('[name="phone"]').value.trim();
+
+        if (!name || !phone) return;
+
+        var text = encodeURIComponent(
+            'Заявка с сайта:\nИмя: ' + name + '\nТелефон: ' + phone
+        );
+        window.open('https://wa.me/78432500670?text=' + text, '_blank');
+        closeModal();
+        callbackForm.reset();
+    });
+
+})();

@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-03-09T17:15:36.248Z",
+  "total": 9,
+  "businesses": [
+    {
+      "name": "Do Posle",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, ул. Суворова, 83",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/before_after/105562205845/",
+      "city": "Краснодар",
+      "category": "ремонт обуви"
+    },
+    {
+      "name": "Салказанти",
+      "address": "Краснодар, Краснодар, Красная ул., 154, Вход с ул. Красной",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/salkazanti/51100322929/",
+      "city": "Краснодар",
+      "category": "ремонт обуви"
+    },
+    {
+      "name": "Chisto Blisto",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, ул. Кубанская Набережная, 39, этаж 1",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/chisto_blisto/29696010397/",
+      "city": "Краснодар",
+      "category": "ремонт обуви"
+    },
+    {
+      "name": "Автомеханик",
+      "address": "Казань, Казань, 2-я Юго-Западная ул., 3А",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,7",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/avtomekhanik/206933620244/",
+      "city": "Казань",
+      "category": "автосервис"
+    },
+    {
+      "name": "БестВей",
+      "address": "Казань, Казань, Спартаковская ул., 12",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/bestway_kazan/180182598765/",
+      "city": "Казань",
+      "category": "автосервис"
+    },
+    {
+      "name": "Next Авто",
+      "address": "Казань, Казань, ул. Тази Гиззата, 29",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,1",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/next_avto/208215680789/",
+      "city": "Казань",
+      "category": "автосервис"
+    },
+    {
+      "name": "Усы",
+      "address": "Самара, Самара, ул. Гагарина, 73",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,9",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/usy/155158710119/",
+      "city": "Самара",
+      "category": "барбершоп"
+    },
+    {
+      "name": "Simple",
+      "address": "Самара, Самара, ул. Авроры, 114А, корп. 5",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/simple/75999944673/",
+      "city": "Самара",
+      "category": "барбершоп"
+    },
+    {
+      "name": "Доберман",
+      "address": "Самара, Самара, ул. Авроры, 150",
+      "phone": "нет данных",
+      "rating": "Рейтинг Рейтинг 4,8",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/doberman_barbershop/155351459504/",
+      "city": "Самара",
+      "category": "барбершоп"
+    }
+  ]
+}

@@ -1,238 +1,350 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Космос Авто — автосервис в Казани | Ремонт автомобилей</title>
-  <meta name="description" content="Автосервис Космос Авто в Казани. Диагностика, ремонт двигателя, ходовой части, электрики, кузовной ремонт, ТО. Качественные запчасти, гарантия на работы.">
-  <meta property="og:title" content="Космос Авто — автосервис в Казани">
-  <meta property="og:description" content="Профессиональный ремонт автомобилей. Диагностика, ремонт двигателя, ходовая, электрика. Гарантия на все работы.">
-  <meta property="og:type" content="website">
-  <link rel="canonical" href="https://example.com/">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "AutoRepair",
-    "name": "Космос Авто",
-    "description": "Профессиональный автосервис в Казани. Диагностика, ремонт двигателя, ходовой части, электрики, кузовной ремонт, ТО.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "ул. Обнорского, 208, корп. 1",
-      "addressLocality": "Казань",
-      "addressRegion": "Республика Татарстан",
-      "addressCountry": "RU"
-    },
-    "telephone": "+7 (843) 250-06-70",
-    "openingHours": ["Mo-Fr 08:00-20:00", "Sa 09:00-18:00", "Su 10:00-16:00"],
-    "priceRange": "$$"
-  }
-  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космос Авто — Автокомплекс в Казани | Сервис, Шиномонтаж, Мойка</title>
+    <meta name="description" content="Автокомплекс Космос Авто в Казани — честный автосервис, шиномонтаж и автомойка. Не навязываем лишних работ. Все марки авто. Запись: +7 (843) 250-06-70.">
+    <meta name="keywords" content="автосервис Казань, автокомплекс Казань, шиномонтаж Казань, автомойка Казань, ремонт авто, диагностика авто, Космос Авто">
+    <meta property="og:title" content="Космос Авто — Автокомплекс в Казани">
+    <meta property="og:description" content="Честный автосервис, шиномонтаж и автомойка. Не навязываем лишних работ.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://placehold.co/1200x720/161B22/1565C0?text=%2B">
+    <meta property="og:url" content="https://kosmos-avto.ru/">
+    <link rel="canonical" href="https://kosmos-avto.ru/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fa/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "Космос Авто",
+      "description": "Автокомплекс в Казани — автосервис, шиномонтаж и автомойка. Все марки авто.",
+      "url": "https://kosmos-avto.ru",
+      "telephone": "+7-843-250-06-70",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Обнорского, 208, корп. 1",
+        "addressLocality": "Казань",
+        "addressRegion": "Республика Татарстан",
+        "postalCode": "420095",
+        "addressCountry": "RU"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 55.86258,
+        "longitude": 49.025143
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "08:00",
+        "closes": "21:00"
+      },
+      "priceRange": "$$"
+    }
+    </script>
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="container">
-      <a href="index.html" class="logo"><i class="fas fa-car-side"></i> Космос Авто</a>
-      <button class="menu-toggle" aria-label="Меню"><i class="fas fa-bars"></i></button>
-      <nav>
-        <a href="index.html" class="active">Главная</a>
-        <a href="about.html">О нас</a>
-        <a href="services.html">Услуги и цены</a>
-        <a href="works.html">Наши работы</a>
-        <a href="contacts.html">Контакты</a>
-      </nav>
-    </div>
-  </header>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#hero" class="header__logo">
+                <span class="header__logo-icon"><i class="fas fa-cog"></i></span>
+                <span class="header__logo-text">КОСМОС АВТО</span>
+            </a>
+            <nav class="header__nav" id="nav">
+                <a href="#services" class="header__link">Услуги</a>
+                <a href="#why-us" class="header__link">Почему мы</a>
+                <a href="#reviews" class="header__link">Отзывы</a>
+                <a href="#contacts" class="header__link">Контакты</a>
+            </nav>
+            <a href="tel:+78432500670" class="header__phone">
+                <i class="fas fa-phone"></i>
+                <span>+7 (843) 250-06-70</span>
+            </a>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-bg" style="background-image: url('https://placehold.co/1400x700/161B22/161B22?text=+');"></div>
-    <div class="container">
-      <div class="section-label fade-in">Автосервис в Казани</div>
-      <h1 class="fade-in">Космос Авто —<br><em>ваш надёжный автосервис</em></h1>
-      <p class="fade-in">Профессиональный ремонт и обслуживание автомобилей любых марок. Современное оборудование, опытные мастера, гарантия на все виды работ.</p>
-      <div class="fade-in">
-        <a href="services.html" class="btn btn-primary">Услуги и цены</a>
-        <a href="contacts.html" class="btn btn-outline" style="margin-left: 12px;">Записаться</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Service Strips -->
-  <section class="service-strips">
-    <div class="service-strip slide-up">
-      <img src="https://placehold.co/600x420/21262D/1565C0?text=+" alt="Диагностика">
-      <div class="overlay">
-        <h3>Диагностика</h3>
-        <p>Компьютерная диагностика двигателя, ходовой части, электрики. Точное определение неисправностей.</p>
-      </div>
-    </div>
-    <div class="service-strip slide-up">
-      <img src="https://placehold.co/600x420/161B22/1565C0?text=+" alt="Ремонт двигателя">
-      <div class="overlay">
-        <h3>Ремонт двигателя</h3>
-        <p>Капитальный и текущий ремонт двигателей. Замена ГРМ, прокладок, сальников.</p>
-      </div>
-    </div>
-    <div class="service-strip slide-up">
-      <img src="https://placehold.co/600x420/0D1117/1565C0?text=+" alt="Ходовая часть">
-      <div class="overlay">
-        <h3>Ходовая часть</h3>
-        <p>Ремонт подвески, замена амортизаторов, рычагов, сайлентблоков, ступичных подшипников.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- How it works -->
-  <section class="section section-alt">
-    <div class="container text-center">
-      <div class="section-label fade-in">Просто и удобно</div>
-      <h2 class="fade-in">Как это работает</h2>
-      <div class="steps mt-lg fade-in">
-        <div class="step">
-          <div class="step-number">1</div>
-          <h4>Позвоните</h4>
-          <p>Свяжитесь с нами по телефону или оставьте заявку на сайте</p>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="https://placehold.co/1400x840/161B22/1565C0?text=%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81" alt="Автосервис" loading="eager">
         </div>
-        <div class="step-connector"></div>
-        <div class="step">
-          <div class="step-number">2</div>
-          <h4>Диагностика</h4>
-          <p>Проведём комплексную диагностику и определим все неисправности</p>
-        </div>
-        <div class="step-connector"></div>
-        <div class="step">
-          <div class="step-number">3</div>
-          <h4>Ремонт</h4>
-          <p>Выполним ремонт качественно с использованием проверенных запчастей</p>
-        </div>
-        <div class="step-connector"></div>
-        <div class="step">
-          <div class="step-number">4</div>
-          <h4>Заберите</h4>
-          <p>Получите автомобиль и гарантию на все выполненные работы</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why us -->
-  <section class="section">
-    <div class="container">
-      <div class="grid-2">
-        <div class="fade-in">
-          <div class="section-label">Почему мы</div>
-          <h2>Профессионализм,<br>подтверждённый делом</h2>
-          <p>Автосервис «Космос Авто» работает в Казани для автовладельцев, которые ценят качество и честный подход. Наши механики регулярно проходят обучение и работают на современном оборудовании.</p>
-          <p>Мы используем только качественные запчасти от проверенных поставщиков. На каждый ремонт даём гарантию, потому что уверены в результате.</p>
-          <a href="about.html" class="btn btn-dark mt-md">Подробнее о нас</a>
-        </div>
-        <div class="fade-in">
-          <div class="grid-2" style="gap: var(--space-sm);">
-            <div style="text-align: center; padding: 2rem; background: var(--color-surface); box-shadow: var(--shadow-sm);">
-              <div style="font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--color-primary);">10+</div>
-              <div style="font-size: var(--fs-small); color: var(--color-text-light); margin-top: 4px;">лет опыта</div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+            <div class="hero__badge">Автокомплекс в Казани</div>
+            <h1 class="hero__title">Честный автосервис<br>без лишних&nbsp;навязываний</h1>
+            <p class="hero__subtitle">Автосервис, шиномонтаж и автомойка в одном месте. Работаем ежедневно с 8:00 до 21:00.</p>
+            <div class="hero__actions">
+                <a href="#callback" class="btn btn--primary" id="hero-cta">Записаться на сервис</a>
+                <a href="tel:+78432500670" class="btn btn--outline">
+                    <i class="fas fa-phone"></i> Позвонить
+                </a>
             </div>
-            <div style="text-align: center; padding: 2rem; background: var(--color-surface); box-shadow: var(--shadow-sm);">
-              <div style="font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--color-primary);">8000+</div>
-              <div style="font-size: var(--fs-small); color: var(--color-text-light); margin-top: 4px;">отремонтированных авто</div>
+        </div>
+        <div class="hero__scroll">
+            <span>Прокрутите вниз</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-head__tag">Наши услуги</span>
+                <h2 class="section-head__title">Всё для вашего&nbsp;автомобиля</h2>
+                <p class="section-head__desc">Полный комплекс услуг — от диагностики до кузовного ремонта. Работаем со всеми марками.</p>
             </div>
-            <div style="text-align: center; padding: 2rem; background: var(--color-surface); box-shadow: var(--shadow-sm);">
-              <div style="font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--color-primary);">97%</div>
-              <div style="font-size: var(--fs-small); color: var(--color-text-light); margin-top: 4px;">довольных клиентов</div>
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-laptop-medical"></i>
+                    </div>
+                    <h3 class="service-card__title">Диагностика</h3>
+                    <p class="service-card__desc">Компьютерная диагностика двигателя, ходовой, электрики. Точно определим проблему.</p>
+                    <div class="service-card__price">от 800 ₽</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <h3 class="service-card__title">Замена масла</h3>
+                    <p class="service-card__desc">Замена моторного масла с фильтрами. Подберём масло под ваш двигатель.</p>
+                    <div class="service-card__price">от 600 ₽</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-circle-notch"></i>
+                    </div>
+                    <h3 class="service-card__title">Шиномонтаж</h3>
+                    <p class="service-card__desc">Сезонная замена, балансировка, ремонт проколов. Легковые и внедорожники.</p>
+                    <div class="service-card__price">от 400 ₽</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3 class="service-card__title">Ходовая часть</h3>
+                    <p class="service-card__desc">Замена стоек, рычагов, сайлентблоков. Ремонт подвески любой сложности.</p>
+                    <div class="service-card__price">от 1 000 ₽</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-spray-can-sparkles"></i>
+                    </div>
+                    <h3 class="service-card__title">Автомойка</h3>
+                    <p class="service-card__desc">Бесконтактная мойка кузова, химчистка салона, полировка кузова.</p>
+                    <div class="service-card__price">от 350 ₽</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-car-burst"></i>
+                    </div>
+                    <h3 class="service-card__title">Кузовной ремонт</h3>
+                    <p class="service-card__desc">Рихтовка, покраска, удаление вмятин. Подбор краски по коду.</p>
+                    <div class="service-card__price">от 3 000 ₽</div>
+                </div>
             </div>
-            <div style="text-align: center; padding: 2rem; background: var(--color-surface); box-shadow: var(--shadow-sm);">
-              <div style="font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; color: var(--color-accent);">12 мес</div>
-              <div style="font-size: var(--fs-small); color: var(--color-text-light); margin-top: 4px;">гарантия</div>
+            <div class="services__cta">
+                <p>Не нашли нужную услугу? Позвоните — подскажем и запишем.</p>
+                <a href="tel:+78432500670" class="btn btn--primary">
+                    <i class="fas fa-phone"></i> +7 (843) 250-06-70
+                </a>
             </div>
-          </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Testimonials -->
-  <section class="section section-dark">
-    <div class="container">
-      <div class="text-center mb-lg">
-        <div class="section-label fade-in">Отзывы</div>
-        <h2 class="fade-in">Что говорят клиенты</h2>
-      </div>
-      <div class="grid-3">
-        <div class="testimonial slide-up">
-          <div class="quote-mark">"</div>
-          <p>Приехал с проблемой в двигателе — диагностировали за час, заказали запчасти и сделали всё за два дня. Цена оказалась даже ниже, чем у дилера. Рекомендую!</p>
-          <div class="author">— Ринат Х.</div>
+    <!-- ========== WHY US ========== -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="section-head section-head--light">
+                <span class="section-head__tag">Наши принципы</span>
+                <h2 class="section-head__title">Почему выбирают нас</h2>
+            </div>
+            <div class="why-us__grid">
+                <div class="why-card">
+                    <div class="why-card__num">01</div>
+                    <div class="why-card__icon"><i class="fas fa-handshake-simple"></i></div>
+                    <h3 class="why-card__title">Не навязываем лишнего</h3>
+                    <p class="why-card__desc">Делаем только то, что действительно нужно вашему автомобилю. Покажем и объясним каждую поломку.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__num">02</div>
+                    <div class="why-card__icon"><i class="fas fa-cars"></i></div>
+                    <h3 class="why-card__title">Все марки авто</h3>
+                    <p class="why-card__desc">Работаем с отечественными, корейскими, японскими, немецкими и другими автомобилями.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__num">03</div>
+                    <div class="why-card__icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 class="why-card__title">Гарантия на работы</h3>
+                    <p class="why-card__desc">Даём гарантию на все виды работ. Если что-то пошло не так — исправим бесплатно.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-card__num">04</div>
+                    <div class="why-card__icon"><i class="fas fa-clock"></i></div>
+                    <h3 class="why-card__title">Работаем ежедневно</h3>
+                    <p class="why-card__desc">Без выходных с 8:00 до 21:00. Удобный подъезд, есть зона ожидания с Wi-Fi.</p>
+                </div>
+            </div>
         </div>
-        <div class="testimonial slide-up">
-          <div class="quote-mark">"</div>
-          <p>Обслуживаю здесь свою Camry уже 3 года. Всегда честная диагностика, не навязывают лишнего. Мастера знают своё дело. Лучший автосервис в Казани.</p>
-          <div class="author">— Алексей П.</div>
-        </div>
-        <div class="testimonial slide-up">
-          <div class="quote-mark">"</div>
-          <p>Заменили всю ходовую на моём Тигуане. Машина стала ехать как новая! Всё сделали в срок, дали гарантию на год. Очень доволен.</p>
-          <div class="author">— Марат С.</div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA -->
-  <section class="section">
-    <div class="container">
-      <div class="cta-section fade-in">
-        <div class="section-label">Запишитесь сегодня</div>
-        <h2>Нужен ремонт авто?</h2>
-        <p>Бесплатная диагностика при ремонте. Позвоните — и мы назовём предварительную стоимость.</p>
-        <a href="contacts.html" class="btn btn-primary"><i class="fas fa-phone"></i> Записаться на ремонт</a>
-      </div>
-    </div>
-  </section>
+    <!-- ========== REVIEWS ========== -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-head__tag">Отзывы клиентов</span>
+                <h2 class="section-head__title">Что говорят о нас</h2>
+            </div>
+            <div class="reviews__grid">
+                <div class="review-card">
+                    <div class="review-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-card__text">Приехал на диагностику ходовой на Камри. Ребята честно сказали, что менять пока ничего не нужно — только стойки стабилизатора. В другом сервисе мне насчитали на 15 тысяч. Теперь только сюда.</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">А</div>
+                        <div>
+                            <div class="review-card__name">Алексей Р.</div>
+                            <div class="review-card__car">Toyota Camry, 2019</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-card__text">Переобулась на зимнюю резину за 40 минут, без записи. Всё аккуратно, диски не поцарапали. Плюс мойку сделали пока ждала. Удобно, что всё в одном месте.</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">М</div>
+                        <div>
+                            <div class="review-card__name">Марина К.</div>
+                            <div class="review-card__car">Kia Sportage, 2021</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+                    </div>
+                    <p class="review-card__text">Поменяли масло и фильтры на моём Дастере, попутно нашли течь антифриза. Устранили в тот же день. Цены нормальные, не задирают. Мастер Ринат — молодец, всё объяснил.</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">И</div>
+                        <div>
+                            <div class="review-card__name">Ильдар Ш.</div>
+                            <div class="review-card__car">Renault Duster, 2020</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-card__text">Делали кузовной ремонт после ДТП — крыло и бампер. Покраска отличная, цвет один в один попали. По срокам не затянули, за 4 дня всё сделали. Рекомендую.</p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar">Р</div>
+                        <div>
+                            <div class="review-card__name">Руслан М.</div>
+                            <div class="review-card__car">Volkswagen Polo, 2018</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4><i class="fas fa-car-side"></i> Космос Авто</h4>
-          <p style="font-size: 0.875rem; margin-top: 0.5rem;">Профессиональный автосервис в Казани. Ремонт и обслуживание автомобилей любых марок. Гарантия на все виды работ.</p>
+    <!-- ========== CONTACTS ========== -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="section-head section-head--light">
+                <span class="section-head__tag">Контакты</span>
+                <h2 class="section-head__title">Как нас найти</h2>
+            </div>
+            <div class="contacts__grid">
+                <div class="contacts__info">
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fas fa-location-dot"></i></div>
+                        <div>
+                            <div class="contact-item__label">Адрес</div>
+                            <div class="contact-item__value">ул. Обнорского, 208, корп. 1, Казань</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <div class="contact-item__label">Телефон</div>
+                            <a href="tel:+78432500670" class="contact-item__value contact-item__value--link">+7 (843) 250-06-70</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <div class="contact-item__label">Режим работы</div>
+                            <div class="contact-item__value">Ежедневно, 8:00 — 21:00</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <div class="contact-item__label">WhatsApp</div>
+                            <a href="https://wa.me/78432500670" target="_blank" rel="noopener" class="contact-item__value contact-item__value--link">Написать в WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="contacts__buttons">
+                        <a href="#callback" class="btn btn--primary" id="contacts-cta">
+                            <i class="fas fa-paper-plane"></i> Записаться
+                        </a>
+                        <a href="https://wa.me/78432500670" target="_blank" rel="noopener" class="btn btn--whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="contacts__map">
+                    <iframe src="https://yandex.ru/map-widget/v1/?ll=49.025143%2C55.86258&z=16&pt=49.025143%2C55.86258%2Cpm2rdm" width="100%" height="100%" frameborder="0" allowfullscreen loading="lazy" title="Космос Авто на карте"></iframe>
+                </div>
+            </div>
         </div>
-        <div>
-          <h4>Навигация</h4>
-          <ul>
-            <li><a href="index.html">Главная</a></li>
-            <li><a href="about.html">О нас</a></li>
-            <li><a href="services.html">Услуги и цены</a></li>
-            <li><a href="works.html">Наши работы</a></li>
-            <li><a href="contacts.html">Контакты</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Контакты</h4>
-          <ul>
-            <li><a href="tel:+78432500670"><i class="fas fa-phone"></i> +7 (843) 250-06-70</a></li>
-            <li><i class="fas fa-map-marker-alt"></i> Казань, ул. Обнорского, 208, корп. 1</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Режим работы</h4>
-          <ul>
-            <li>Пн-Пт: 8:00 - 20:00</li>
-            <li>Сб: 9:00 - 18:00</li>
-            <li>Вс: 10:00 - 16:00</li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>&copy; 2026 Космос Авто. Все права защищены.</span>
-        <span>Казань, ул. Обнорского, 208, корп. 1</span>
-      </div>
-    </div>
-  </footer>
+    </section>
 
-  <script src="js/main.js"></script>
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__copy">&copy; 2026 Космос Авто. Автокомплекс в Казани.</div>
+            <a href="tel:+78432500670" class="footer__phone">
+                <i class="fas fa-phone"></i> +7 (843) 250-06-70
+            </a>
+        </div>
+    </footer>
+
+    <!-- ========== CALLBACK MODAL ========== -->
+    <div class="modal" id="callbackModal">
+        <div class="modal__backdrop" id="modalBackdrop"></div>
+        <div class="modal__dialog">
+            <button class="modal__close" id="modalClose" aria-label="Закрыть">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <h3 class="modal__title">Запись на сервис</h3>
+            <p class="modal__desc">Оставьте имя и телефон — мы перезвоним или напишем в WhatsApp для подтверждения.</p>
+            <form class="modal__form" id="callbackForm">
+                <input type="text" name="name" placeholder="Ваше имя" required class="modal__input" autocomplete="name">
+                <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required class="modal__input" autocomplete="tel">
+                <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
 </body>
 </html>

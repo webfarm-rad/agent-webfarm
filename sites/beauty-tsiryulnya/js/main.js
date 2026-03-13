@@ -1,93 +1,89 @@
-document.addEventListener('DOMContentLoaded', function () {
+/* ============================================
+   ЦИРЮЛЬНЯ -- Minimal JS
+   Burger menu, smooth scroll, header shrink
+   ============================================ */
 
-  // --- Mobile menu toggle ---
-  const header = document.querySelector('.site-header');
-  const menuToggle = document.querySelector('.menu-toggle');
+document.addEventListener('DOMContentLoaded', () => {
 
-  if (menuToggle && header) {
-    menuToggle.addEventListener('click', function (e) {
-      e.stopPropagation();
-      header.classList.toggle('nav-open');
-    });
-
-    // Close on nav link click
-    document.querySelectorAll('.site-header nav a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        header.classList.remove('nav-open');
-      });
-    });
-
-    // Close on outside click
-    document.addEventListener('click', function (e) {
-      if (!header.contains(e.target)) {
-        header.classList.remove('nav-open');
-      }
-    });
-  }
-
-  // --- Smooth scroll for anchor links ---
-  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-    link.addEventListener('click', function (e) {
-      var targetId = this.getAttribute('href');
-      if (targetId === '#') return;
-      var target = document.querySelector(targetId);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
-  });
-
-  // --- Scroll animations (IntersectionObserver) ---
-  var animatedElements = document.querySelectorAll('.fade-in, .slide-up');
-  if (animatedElements.length > 0 && 'IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-
-    animatedElements.forEach(function (el) {
-      observer.observe(el);
-    });
-  }
-
-  // --- Active navigation highlight ---
-  var currentPage = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.site-header nav a').forEach(function (link) {
-    var href = link.getAttribute('href');
-    if (href === currentPage || (currentPage === '' && href === 'index.html')) {
-      link.classList.add('active');
+    /* --- Header shrink on scroll --- */
+    const header = document.querySelector('.header');
+    function checkScroll() {
+        if (!header) return;
+        header.classList.toggle('scrolled', window.scrollY > 30);
     }
-  });
+    window.addEventListener('scroll', checkScroll, { passive: true });
+    checkScroll();
 
-  // --- Sticky header shadow ---
-  if (header) {
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 50) {
-        header.classList.add('scrolled');
-      } else {
-        header.classList.remove('scrolled');
-      }
-    });
-  }
+    /* --- Burger menu toggle --- */
+    const burger = document.querySelector('.burger');
+    const mobileNav = document.querySelector('.mobile-nav');
 
-  // --- Back to top ---
-  var backToTop = document.getElementById('backToTop');
-  if (backToTop) {
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 400) {
-        backToTop.style.display = 'flex';
-      } else {
-        backToTop.style.display = 'none';
-      }
+    if (burger && mobileNav) {
+        burger.addEventListener('click', () => {
+            const isOpen = burger.classList.toggle('open');
+            mobileNav.classList.toggle('open');
+            if (isOpen) {
+                mobileNav.removeAttribute('hidden');
+            } else {
+                mobileNav.setAttribute('hidden', '');
+            }
+            document.body.classList.toggle('no-scroll');
+            burger.setAttribute('aria-expanded', isOpen);
+        });
+
+        // Close menu on link click
+        mobileNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('open');
+                mobileNav.classList.remove('open');
+                mobileNav.setAttribute('hidden', '');
+                document.body.classList.remove('no-scroll');
+                burger.setAttribute('aria-expanded', 'false');
+            });
+        });
+    }
+
+    /* --- Smooth scroll for anchor links --- */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', (e) => {
+            const id = anchor.getAttribute('href');
+            if (id === '#' || id === '#top') {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                return;
+            }
+            const target = document.querySelector(id);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
     });
-    backToTop.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  }
+
+    /* --- Active nav link on scroll --- */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function highlightNav() {
+        const y = window.scrollY + 100;
+        sections.forEach(sec => {
+            const top = sec.offsetTop;
+            const h = sec.offsetHeight;
+            const id = sec.getAttribute('id');
+            if (y >= top && y < top + h) {
+                navLinks.forEach(l => {
+                    l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+                });
+            }
+        });
+    }
+
+    if (navLinks.length && sections.length) {
+        window.addEventListener('scroll', highlightNav, { passive: true });
+    }
+
+    /* --- Footer year --- */
+    const yearEl = document.querySelector('.js-year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 });

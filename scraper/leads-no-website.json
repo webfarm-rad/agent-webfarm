@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-03-09T18:55:46.557Z",
+  "total": 5,
+  "byLevel": {
+    "BASIC": 0,
+    "STANDARD": 4,
+    "FULL": 1
+  },
+  "businesses": [
+    {
+      "name": "Профиль эстетики",
+      "address": "Краснодар, Краснодар, Старокубанская ул., 92",
+      "phone": "+7 (918) 081-43-68",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/132926595279/",
+      "city": "Краснодар",
+      "category": "косметология",
+      "hasWebsite": false,
+      "level": "FULL",
+      "levelScore": 6,
+      "reviewCount": 42,
+      "ratingValue": 5.046,
+      "photosCount": 62
+    },
+    {
+      "name": "Апполония",
+      "address": "Краснодар, Краснодар, Ставропольская ул., 26",
+      "phone": "+7 (918) 466-44-84",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/apolloniya/90320575929/",
+      "city": "Краснодар",
+      "category": "стоматология",
+      "hasWebsite": false,
+      "level": "STANDARD",
+      "levelScore": 5,
+      "reviewCount": 84,
+      "ratingValue": 5,
+      "photosCount": 2
+    },
+    {
+      "name": "Дзен Лазер",
+      "address": "Краснодар, Краснодар, ул. Академика Лукьяненко, 12/1, этаж 1",
+      "phone": "+7 (918) 180-50-10",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/dzen_lazer/114202980959/",
+      "city": "Краснодар",
+      "category": "лазерная эпиляция",
+      "hasWebsite": false,
+      "level": "STANDARD",
+      "levelScore": 4,
+      "reviewCount": 45,
+      "ratingValue": 5,
+      "photosCount": 2
+    },
+    {
+      "name": "Индустрия Улыбок",
+      "address": "Краснодар, Краснодар, микрорайон Центральный, Индустриальная ул., 119,",
+      "phone": "+7 (965) 457-44-78",
+      "rating": "Рейтинг Рейтинг 4,7",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/industriya_ulybok/49045702569/",
+      "city": "Краснодар",
+      "category": "стоматология",
+      "hasWebsite": false,
+      "level": "STANDARD",
+      "levelScore": 5,
+      "reviewCount": 13,
+      "ratingValue": 4.7,
+      "photosCount": 69
+    },
+    {
+      "name": "Love yourself",
+      "address": "Краснодар, Краснодар, Западный внутригородской округ, Кожевенная ул., 24",
+      "phone": "+7 (989) 087-46-07",
+      "rating": "Рейтинг Рейтинг 5,0",
+      "reviews": "0",
+      "link": "https://yandex.com/maps/org/love_yourself/47995170550/",
+      "city": "Краснодар",
+      "category": "косметология",
+      "hasWebsite": false,
+      "level": "STANDARD",
+      "levelScore": 5,
+      "reviewCount": 73,
+      "ratingValue": 5,
+      "photosCount": 2
+    }
+  ]
+}
