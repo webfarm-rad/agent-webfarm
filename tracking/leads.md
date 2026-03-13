@@ -12,6 +12,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-mily/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-mily/
 - **Источник:** Яндекс.Карты
 
 ---
@@ -26,6 +27,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-salkazanti/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-salkazanti/
 - **Яндекс:** https://yandex.com/maps/org/salkazanti/51100322929/
 - **Источник:** Яндекс.Карты
 
@@ -39,6 +41,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-doposle/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-doposle/
 - **Яндекс:** https://yandex.com/maps/org/before_after/105562205845/
 - **Источник:** Яндекс.Карты
 
@@ -52,6 +55,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-sapozhnik/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-sapozhnik/
 - **Яндекс:** https://yandex.com/maps/org/shoe_repair/105700086502/
 - **Источник:** Яндекс.Карты
 
@@ -65,6 +69,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-shikblesk/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-shikblesk/
 - **Яндекс:** https://yandex.com/maps/org/shikblesk/7864356329/
 - **Источник:** Яндекс.Карты
 
@@ -78,6 +83,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-astraartel/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-astraartel/
 - **Яндекс:** https://yandex.com/maps/org/astraartel/98268900399/
 - **Источник:** Яндекс.Карты
 
@@ -91,7 +97,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/auto-kosmos/`
-- **Demo URL:** https://kosmos-avto-demo.netlify.app
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/auto-kosmos/
 - **Яндекс:** https://yandex.com/maps/org/kosmos_avto/189748842083/
 - **Источник:** Яндекс.Карты
 
@@ -105,7 +111,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/beauty-tsiryulnya/`
-- **Demo URL:** https://tsiryulnya-demo.netlify.app
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/beauty-tsiryulnya/
 - **Яндекс:** https://yandex.com/maps/org/cirulnya/95890191781/
 - **Источник:** Яндекс.Карты
 
@@ -119,6 +125,7 @@
 - **Приоритет:** MEDIUM
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-sneakerklin/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-sneakerklin/
 - **Яндекс:** https://yandex.com/maps/org/sneaker_klin/191442670197/
 - **Источник:** Яндекс.Карты
 
@@ -132,6 +139,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/auto-garageexpress/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/auto-garageexpress/
 - **Яндекс:** https://yandex.com/maps/org/garageexpress/4711189230/
 - **Источник:** Яндекс.Карты
 
@@ -145,6 +153,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/shoe-repair-gagarina/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/shoe-repair-gagarina/
 - **Яндекс:** https://yandex.com/maps/org/remont_obuvi/1186337819/
 - **Источник:** Яндекс.Карты
 
@@ -159,6 +168,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/cosmetology-kprofi/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/cosmetology-kprofi/
 - **Яндекс:** https://yandex.com/maps/org/k_profi/94136216247/
 - **Источник:** Яндекс.Карты
 
@@ -173,6 +183,7 @@
 - **Приоритет:** HIGH
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/cosmetology-profiljestetiki/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/cosmetology-profiljestetiki/
 - **Отзывы:** 42, рейтинг 5.0
 - **Яндекс:** https://yandex.com/maps/org/132926595279/
 - **Источник:** Яндекс.Карты (автопоиск Краснодар)
@@ -188,6 +199,7 @@
 - **Приоритет:** MEDIUM
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/dental-apolloniya/`
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/dental-apolloniya/
 - **Отзывы:** 84, рейтинг 5.0
 - **Яндекс:** https://yandex.com/maps/org/apolloniya/90320575929/
 - **Источник:** Яндекс.Карты (автопоиск Краснодар)
@@ -203,7 +215,7 @@
 - **Приоритет:** MEDIUM
 - **Статус:** demo_created
 - **Демо-сайт:** `sites/laser-dzenlaser/`
-- **Demo URL:** http://87.249.38.179/dzenlaser/
+- **Demo URL:** https://webfarm-rad.github.io/agent-webfarm/sites/laser-dzenlaser/
 - **Отзывы:** 45, рейтинг 5.0
 - **Яндекс:** https://yandex.com/maps/org/dzen_lazer/114202980959/
 - **Источник:** Яндекс.Карты (автопоиск Краснодар)
